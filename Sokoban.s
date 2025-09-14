@@ -1028,7 +1028,6 @@ exit:
 
     
 # --- HELPER FUNCTIONS ---
-# Feel free to use, modify, or add to them however you see fit.
      
 # Arguments: an integer MAX in a0
 # Return: A number from 0 (inclusive) to MAX (exclusive)
